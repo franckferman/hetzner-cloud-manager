@@ -130,16 +130,24 @@ func (s *Service) Delete(ctx context.Context, idOrName string) error {
 }
 
 // PowerOn boots a server.
-func (s *Service) PowerOn(ctx context.Context, idOrName string) error { return s.power(ctx, idOrName, "on") }
+func (s *Service) PowerOn(ctx context.Context, idOrName string) error {
+	return s.power(ctx, idOrName, "on")
+}
 
 // PowerOff hard-stops a server.
-func (s *Service) PowerOff(ctx context.Context, idOrName string) error { return s.power(ctx, idOrName, "off") }
+func (s *Service) PowerOff(ctx context.Context, idOrName string) error {
+	return s.power(ctx, idOrName, "off")
+}
 
 // Reboot soft-reboots a server.
-func (s *Service) Reboot(ctx context.Context, idOrName string) error { return s.power(ctx, idOrName, "reboot") }
+func (s *Service) Reboot(ctx context.Context, idOrName string) error {
+	return s.power(ctx, idOrName, "reboot")
+}
 
 // Reset hard-resets a server.
-func (s *Service) Reset(ctx context.Context, idOrName string) error { return s.power(ctx, idOrName, "reset") }
+func (s *Service) Reset(ctx context.Context, idOrName string) error {
+	return s.power(ctx, idOrName, "reset")
+}
 
 func (s *Service) power(ctx context.Context, idOrName, action string) error {
 	srv, err := s.Get(ctx, idOrName)
