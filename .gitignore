@@ -1,0 +1,4 @@
+/hetzner-cloud-manager
+/hcm
+*.exe
+.env
